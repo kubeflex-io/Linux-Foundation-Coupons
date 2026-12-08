@@ -4,7 +4,7 @@ Want to be the first to know about future promotions? Bookmark this page: https:
 
 ---
 
-### [65% OFF] Linux Foundation Black Friday Sale! [ 7th of Dec ]
+### [65% OFF] Linux Foundation Black Friday Sale! [ 9th of Dec ]
 
 ### 60% off Bundles with code: BFCM26BUNCD
 - [x] [KCSA + CKS](https://tidd.ly/3FsOhYh)
